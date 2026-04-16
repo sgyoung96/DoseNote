@@ -1,0 +1,186 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\User\\MyApplications\\Develop\\Brother\\DoseNote\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AC7AF6CE-CD8B-4C10-8C26-FDAF6E74820E}|DoseNote\\DoseNote.csproj|D:\\User\\MyApplications\\Develop\\Brother\\DoseNote\\dosenote\\domain\\models\\storagepathmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC7AF6CE-CD8B-4C10-8C26-FDAF6E74820E}|DoseNote\\DoseNote.csproj|solutionrelative:dosenote\\domain\\models\\storagepathmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC7AF6CE-CD8B-4C10-8C26-FDAF6E74820E}|DoseNote\\DoseNote.csproj|D:\\User\\MyApplications\\Develop\\Brother\\DoseNote\\dosenote\\domain\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC7AF6CE-CD8B-4C10-8C26-FDAF6E74820E}|DoseNote\\DoseNote.csproj|solutionrelative:dosenote\\domain\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC7AF6CE-CD8B-4C10-8C26-FDAF6E74820E}|DoseNote\\DoseNote.csproj|d:\\user\\myapplications\\develop\\brother\\dosenote\\dosenote\\domain\\models\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC7AF6CE-CD8B-4C10-8C26-FDAF6E74820E}|DoseNote\\DoseNote.csproj|solutionrelative:dosenote\\domain\\models\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC7AF6CE-CD8B-4C10-8C26-FDAF6E74820E}|DoseNote\\DoseNote.csproj|d:\\user\\myapplications\\develop\\brother\\dosenote\\dosenote\\presentation\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC7AF6CE-CD8B-4C10-8C26-FDAF6E74820E}|DoseNote\\DoseNote.csproj|solutionrelative:dosenote\\presentation\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC7AF6CE-CD8B-4C10-8C26-FDAF6E74820E}|DoseNote\\DoseNote.csproj|D:\\User\\MyApplications\\Develop\\Brother\\DoseNote\\dosenote\\presentation\\views\\registerpopup.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{AC7AF6CE-CD8B-4C10-8C26-FDAF6E74820E}|DoseNote\\DoseNote.csproj|solutionrelative:dosenote\\presentation\\views\\registerpopup.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC7AF6CE-CD8B-4C10-8C26-FDAF6E74820E}|DoseNote\\DoseNote.csproj|D:\\User\\MyApplications\\Develop\\Brother\\DoseNote\\dosenote\\presentation\\controls\\appmenubar.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{AC7AF6CE-CD8B-4C10-8C26-FDAF6E74820E}|DoseNote\\DoseNote.csproj|solutionrelative:dosenote\\presentation\\controls\\appmenubar.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 1998,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:144:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:143:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:142:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:141:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserModel.cs",
+              "DocumentMoniker": "D:\\User\\MyApplications\\Develop\\Brother\\DoseNote\\DoseNote\\Domain\\Models\\UserModel.cs",
+              "RelativeDocumentMoniker": "DoseNote\\Domain\\Models\\UserModel.cs",
+              "ToolTip": "D:\\User\\MyApplications\\Develop\\Brother\\DoseNote\\DoseNote\\Domain\\Models\\UserModel.cs",
+              "RelativeToolTip": "DoseNote\\Domain\\Models\\UserModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T05:02:24.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RegisterPopup.xaml",
+              "DocumentMoniker": "D:\\User\\MyApplications\\Develop\\Brother\\DoseNote\\DoseNote\\Presentation\\Views\\RegisterPopup.xaml",
+              "RelativeDocumentMoniker": "DoseNote\\Presentation\\Views\\RegisterPopup.xaml",
+              "ToolTip": "D:\\User\\MyApplications\\Develop\\Brother\\DoseNote\\DoseNote\\Presentation\\Views\\RegisterPopup.xaml",
+              "RelativeToolTip": "DoseNote\\Presentation\\Views\\RegisterPopup.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-15T03:46:18.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "D:\\User\\MyApplications\\Develop\\Brother\\DoseNote\\DoseNote\\Domain\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "DoseNote\\Domain\\Services\\UserService.cs",
+              "ToolTip": "D:\\User\\MyApplications\\Develop\\Brother\\DoseNote\\DoseNote\\Domain\\Services\\UserService.cs",
+              "RelativeToolTip": "DoseNote\\Domain\\Services\\UserService.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAiwCoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T03:39:22.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StoragePathModel.cs",
+              "DocumentMoniker": "D:\\User\\MyApplications\\Develop\\Brother\\DoseNote\\DoseNote\\Domain\\Models\\StoragePathModel.cs",
+              "RelativeDocumentMoniker": "DoseNote\\Domain\\Models\\StoragePathModel.cs",
+              "ToolTip": "D:\\User\\MyApplications\\Develop\\Brother\\DoseNote\\DoseNote\\Domain\\Models\\StoragePathModel.cs",
+              "RelativeToolTip": "DoseNote\\Domain\\Models\\StoragePathModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvxQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T03:38:24.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "D:\\User\\MyApplications\\Develop\\Brother\\DoseNote\\DoseNote\\Presentation\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "DoseNote\\Presentation\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "D:\\User\\MyApplications\\Develop\\Brother\\DoseNote\\DoseNote\\Presentation\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "DoseNote\\Presentation\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAAJ4AAAAAAAAAAADwv6sAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T03:36:28.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppMenuBar.xaml",
+              "DocumentMoniker": "D:\\User\\MyApplications\\Develop\\Brother\\DoseNote\\DoseNote\\Presentation\\Controls\\AppMenuBar.xaml",
+              "RelativeDocumentMoniker": "DoseNote\\Presentation\\Controls\\AppMenuBar.xaml",
+              "ToolTip": "D:\\User\\MyApplications\\Develop\\Brother\\DoseNote\\DoseNote\\Presentation\\Controls\\AppMenuBar.xaml",
+              "RelativeToolTip": "DoseNote\\Presentation\\Controls\\AppMenuBar.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-15T03:35:41.445Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1907,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 778,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
